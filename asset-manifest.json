@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/khalidallib/components.git/static/css/main.d92922f3.css",
+    "main.js": "/khalidallib/components.git/static/js/main.7b2f0d73.js",
+    "static/media/meta.png": "/khalidallib/components.git/static/media/meta.395d9fac0db52eec352c.png",
+    "static/media/microsoft.png": "/khalidallib/components.git/static/media/microsoft.c8535d0475d866894dfd.png",
+    "index.html": "/khalidallib/components.git/index.html",
+    "main.d92922f3.css.map": "/khalidallib/components.git/static/css/main.d92922f3.css.map",
+    "main.7b2f0d73.js.map": "/khalidallib/components.git/static/js/main.7b2f0d73.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d92922f3.css",
+    "static/js/main.7b2f0d73.js"
+  ]
+}
